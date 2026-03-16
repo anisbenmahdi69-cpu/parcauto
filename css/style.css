@@ -1,0 +1,146 @@
+/* ============================================
+   PARC AUTO - MAIN STYLESHEET
+   Professional Fleet Management System
+   ============================================
+   
+   This file imports all CSS modules.
+   For better organization and maintenance.
+   ============================================ */
+
+@import url("variables.css");
+@import url("base.css");
+@import url("layout.css");
+@import url("components.css");
+@import url("dashboard.css");
+@import url("tables.css");
+@import url("animations.css");
+@import url("ui-elements.css");
+@import url("chauffeurs.css");
+@import url("vehicules.css");
+@import url("rapports.css");
+@import url("documents.css");
+@import url("sinistres.css");
+@import url("interventions.css");
+@import url("carburant.css");
+@import url("utilisateurs.css");
+@import url("services.css");
+@import url("compagnie-assurances.css");
+@import url("controle-techniques.css");
+@import url("garage-prestataires.css");
+@import url("dossiers.css");
+
+/* ============================================
+   ADDITIONAL GLOBAL STYLES & OVERRIDES
+   ============================================ */
+
+/* ─────────────────────────────────────────
+   PAGE BACKGROUND GRADIENT
+   ───────────────────────────────────────── */
+body {
+    background:
+        radial-gradient(
+            ellipse at 0% 0%,
+            rgba(30, 45, 120, 0.03) 0%,
+            transparent 50%
+        ),
+        radial-gradient(
+            ellipse at 100% 0%,
+            rgba(59, 130, 246, 0.03) 0%,
+            transparent 50%
+        ),
+        radial-gradient(
+            ellipse at 100% 100%,
+            rgba(30, 45, 120, 0.02) 0%,
+            transparent 50%
+        ),
+        var(--bg-primary);
+}
+
+/* ─────────────────────────────────────────
+   SMOOTH PAGE TRANSITIONS
+   ───────────────────────────────────────── */
+.section,
+.panel {
+}
+
+/* ─────────────────────────────────────────
+   CHART CONTAINER ADJUSTMENTS
+   ───────────────────────────────────────── */
+canvas {
+    max-width: 100%;
+}
+
+/* ─────────────────────────────────────────
+   RESPONSIVE TABLE IMPROVEMENTS
+   ───────────────────────────────────────── */
+@media (max-width: 1024px) {
+    .table-wrapper {
+        margin: 0 calc(var(--space-4) * -1);
+        padding: 0 var(--space-4);
+    }
+}
+
+/* ─────────────────────────────────────────
+   PRINT STYLES
+   ───────────────────────────────────────── */
+@media print {
+    header,
+    nav,
+    .btn,
+    .modal {
+        display: none !important;
+    }
+
+    main {
+        margin: 0;
+        padding: 0;
+    }
+
+    .card {
+        box-shadow: none;
+        border: 1px solid #ddd;
+        break-inside: avoid;
+    }
+}
+
+/* ─────────────────────────────────────────
+   HIGH CONTRAST MODE SUPPORT
+   ───────────────────────────────────────── */
+@media (prefers-contrast: high) {
+    :root {
+        --border-light: #999;
+        --text-muted: #666;
+    }
+
+    .btn {
+        border-width: 2px;
+    }
+}
+
+/* ─────────────────────────────────────────
+   REDUCED MOTION
+   ───────────────────────────────────────── */
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+    }
+}
+
+/* ─────────────────────────────────────────
+   DARK MODE READY (Optional - Add later)
+   ───────────────────────────────────────── */
+/* 
+@media (prefers-color-scheme: dark) {
+    :root {
+        --bg-primary: #0f172a;
+        --bg-secondary: #1e293b;
+        --text-primary: #f8fafc;
+        --text-secondary: #cbd5e1;
+        --border-light: #334155;
+    }
+}
+*/

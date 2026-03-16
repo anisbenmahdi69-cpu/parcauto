@@ -1,0 +1,423 @@
+/* ============================================
+   PARC AUTO - CONTRÔLE TECHNIQUE STYLES
+   ============================================ */
+
+/* Section */
+#tables-controle-techniques {
+    animation: fadeIn 0.3s ease;
+}
+
+#tables-controle-techniques .section-header {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+}
+
+#tables-controle-techniques .section-header h2 {
+    display: flex;
+    align-items: center;
+    gap: var(--space-3);
+    font-size: var(--text-2xl);
+    font-weight: var(--font-bold);
+    color: var(--text-primary);
+    margin-bottom: var(--space-1);
+}
+
+#tables-controle-techniques .section-header h2 .icon-box {
+    width: 40px;
+    height: 40px;
+    background: var(--accent);
+    color: white;
+    border-radius: var(--radius-lg);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 4px 12px rgba(30, 45, 120, 0.4);
+}
+
+#tables-controle-techniques .section-header p {
+    color: var(--text-tertiary);
+    font-size: var(--text-sm);
+    margin: 0;
+    padding-left: calc(40px + var(--space-3));
+}
+
+/* Cards */
+#tables-controle-techniques .table-card {
+    border-left: 4px solid var(--accent);
+    margin-bottom: var(--space-4);
+    transition: all 0.2s ease;
+}
+
+#tables-controle-techniques .table-card:hover {
+    box-shadow: var(--shadow-md);
+}
+
+/* Table subheader */
+#tables-controle-techniques .section-subheader {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: var(--space-3) var(--space-4);
+    background: var(--bg-secondary);
+    border-bottom: 1px solid var(--border-light);
+    flex-wrap: wrap;
+    gap: var(--space-3);
+}
+
+#tables-controle-techniques .section-subheader h3 {
+    font-size: var(--text-sm);
+    font-weight: var(--font-semibold);
+    color: var(--text-primary);
+    margin: 0;
+    display: flex;
+    align-items: center;
+    gap: var(--space-2);
+}
+
+#tables-controle-techniques .stat-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: var(--space-1);
+    padding: var(--space-1) var(--space-3);
+    font-size: var(--text-xs);
+    font-weight: var(--font-bold);
+    background: var(--accent);
+    color: white;
+    border-radius: var(--radius-full);
+    box-shadow: 0 2px 6px rgba(30, 45, 120, 0.3);
+}
+
+#tables-controle-techniques .subheader-actions {
+    display: flex;
+    align-items: center;
+    gap: var(--space-3);
+    flex-wrap: wrap;
+}
+
+#tables-controle-techniques .search-box {
+    position: relative;
+    display: flex;
+    align-items: center;
+}
+
+#tables-controle-techniques .search-box svg {
+    position: absolute;
+    left: var(--space-3);
+    color: var(--text-muted);
+    pointer-events: none;
+    z-index: 1;
+}
+
+#tables-controle-techniques .search-box input {
+    padding-left: var(--space-9);
+    min-width: 200px;
+    background: var(--bg-tertiary);
+    border: 1px solid var(--border-light);
+    border-radius: var(--radius-lg);
+    transition: all var(--transition-fast);
+}
+
+#tables-controle-techniques .search-box input:focus {
+    background: var(--bg-secondary);
+    border-color: var(--info-400);
+    box-shadow: 0 0 0 3px rgba(8, 145, 178, 0.1);
+}
+
+#tables-controle-techniques .filters {
+    display: inline-flex;
+    align-items: center;
+    gap: var(--space-2);
+    flex-wrap: nowrap;
+}
+
+#tables-controle-techniques .filters select {
+    display: inline-flex;
+    background: var(--bg-tertiary);
+    border: 1px solid var(--border-light);
+    border-radius: var(--radius-md);
+    padding: var(--space-2) var(--space-3);
+    font-size: var(--text-sm);
+    color: var(--text-primary);
+    transition: all var(--transition-fast);
+}
+
+#tables-controle-techniques .filters select:hover,
+#tables-controle-techniques .filters select:focus {
+    background: var(--bg-secondary);
+    border-color: var(--border-medium);
+}
+
+/* Table styles */
+#tables-controle-techniques .table-wrapper {
+    overflow-x: auto;
+}
+
+#tables-controle-techniques table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+#tables-controle-techniques thead tr {
+    background: var(--bg-secondary);
+    border-bottom: 2px solid var(--border-light);
+}
+
+#tables-controle-techniques th {
+    padding: var(--space-3) var(--space-4);
+    text-align: left;
+    font-size: var(--text-xs);
+    font-weight: var(--font-semibold);
+    color: var(--text-muted);
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+#tables-controle-techniques tbody tr {
+    border-bottom: 1px solid var(--border-light);
+    transition: all var(--transition-fast);
+    cursor: pointer;
+}
+
+#tables-controle-techniques tbody tr:hover {
+    background: var(--bg-secondary);
+}
+
+#tables-controle-techniques td {
+    padding: var(--space-3) var(--space-4);
+    font-size: var(--text-sm);
+    color: var(--text-primary);
+    vertical-align: middle;
+}
+
+#tables-controle-techniques .text-muted {
+    color: var(--text-muted);
+}
+
+/* Code badge */
+#tables-controle-techniques .code-badge {
+    display: inline-flex;
+    align-items: center;
+    padding: var(--space-1) var(--space-2);
+    background: var(--bg-tertiary);
+    color: var(--accent);
+    font-family: var(--font-mono);
+    font-size: var(--text-xs);
+    font-weight: var(--font-semibold);
+    border-radius: var(--radius-sm);
+    border: 1px solid var(--border-light);
+}
+
+/* Badge statut */
+#tables-controle-techniques .badge {
+    display: inline-flex;
+    align-items: center;
+    padding: var(--space-1) var(--space-2);
+    font-size: var(--text-xs);
+    font-weight: var(--font-semibold);
+    border-radius: var(--radius-full);
+    text-transform: capitalize;
+}
+
+#tables-controle-techniques .badge.disponible {
+    background: rgba(16, 185, 129, 0.1);
+    color: var(--success-600);
+}
+
+#tables-controle-techniques .badge.interdit {
+    background: rgba(239, 68, 68, 0.1);
+    color: var(--danger-600);
+}
+
+/* Action buttons */
+#tables-controle-techniques .row-actions {
+    display: flex;
+    justify-content: center;
+    gap: var(--space-1);
+}
+
+#tables-controle-techniques .action-btn {
+    width: 28px;
+    height: 28px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: none;
+    border-radius: var(--radius-md);
+    cursor: pointer;
+    transition: all 0.15s;
+}
+
+#tables-controle-techniques .action-btn.edit {
+    background: var(--primary-100);
+    color: var(--primary-600);
+}
+
+#tables-controle-techniques .action-btn.edit:hover,
+#tables-controle-techniques .action-btn.edit:focus {
+    background: var(--primary-500);
+    color: white;
+}
+
+#tables-controle-techniques .action-btn.delete {
+    background: var(--danger-100);
+    color: var(--danger-600);
+}
+
+#tables-controle-techniques .action-btn.delete:hover,
+#tables-controle-techniques .action-btn.delete:focus {
+    background: var(--danger-500);
+    color: white;
+}
+
+/* ============================================
+   MODAL - FORMULAIRE
+   ============================================ */
+
+#controle-technique-modal {
+    position: fixed;
+    inset: 0;
+    z-index: 1000;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: var(--space-4);
+}
+
+#controle-technique-modal.hidden {
+    display: none;
+}
+
+#controle-technique-modal .modal-backdrop {
+    position: absolute;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.5);
+    backdrop-filter: blur(4px);
+}
+
+#controle-technique-modal .modal-dialog {
+    position: relative;
+    width: 100%;
+    max-width: 560px;
+    background: var(--bg-primary);
+    border-radius: var(--radius-xl);
+    box-shadow: var(--shadow-xl);
+    animation: modalSlideIn 0.3s ease;
+}
+
+#controle-technique-modal .modal-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: var(--space-4) var(--space-5);
+    border-bottom: 1px solid var(--border-light);
+}
+
+#controle-technique-modal .modal-header h3 {
+    display: flex;
+    align-items: center;
+    gap: var(--space-2);
+    font-size: var(--text-lg);
+    font-weight: var(--font-semibold);
+    color: var(--text-primary);
+    margin: 0;
+}
+
+#controle-technique-modal .modal-header h3 svg {
+    color: var(--accent);
+}
+
+#controle-technique-modal .close-btn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 32px;
+    height: 32px;
+    padding: 0;
+    border: none;
+    background: transparent;
+    border-radius: var(--radius-md);
+    color: var(--text-muted);
+    cursor: pointer;
+    transition: all var(--transition-fast);
+}
+
+#controle-technique-modal .close-btn:hover {
+    background: var(--bg-tertiary);
+    color: var(--text-primary);
+}
+
+#controle-technique-modal form {
+    padding: var(--space-5);
+}
+
+#controle-technique-modal .form-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: var(--space-4);
+    margin-bottom: var(--space-4);
+}
+
+#controle-technique-modal .form-group {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-2);
+}
+
+#controle-technique-modal .form-group.full-width {
+    grid-column: 1 / -1;
+}
+
+#controle-technique-modal .form-group label {
+    font-size: var(--text-sm);
+    font-weight: var(--font-medium);
+    color: var(--text-secondary);
+}
+
+#controle-technique-modal .form-group input,
+#controle-technique-modal .form-group select,
+#controle-technique-modal .form-group textarea {
+    padding: var(--space-2) var(--space-3);
+    border: 1px solid var(--border-light);
+    border-radius: var(--radius-md);
+    font-size: var(--text-sm);
+    background: var(--bg-secondary);
+    color: var(--text-primary);
+    transition: all var(--transition-fast);
+}
+
+#controle-technique-modal .form-group input:focus,
+#controle-technique-modal .form-group select:focus,
+#controle-technique-modal .form-group textarea:focus {
+    outline: none;
+    border-color: var(--accent);
+    box-shadow: 0 0 0 3px rgba(30, 45, 120, 0.15);
+}
+
+#controle-technique-modal .form-actions {
+    display: flex;
+    justify-content: flex-end;
+    gap: var(--space-3);
+    padding-top: var(--space-4);
+    border-top: 1px solid var(--border-light);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    #controle-technique-modal .form-grid {
+        grid-template-columns: 1fr;
+    }
+
+    #tables-controle-techniques .section-subheader {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    #tables-controle-techniques .subheader-actions {
+        width: 100%;
+    }
+
+    #tables-controle-techniques .search-box input {
+        min-width: 100%;
+    }
+}
